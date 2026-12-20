@@ -20,7 +20,7 @@ We install a secure AI software factory inside your company, move you off expens
 
 ### What we do
 
-| | |
+| Service | What you get |
 | --- | --- |
 | **[The AI Software Factory](https://buildlinelabs.com/software-factory)** | Your own in-house software production line, with the guardrails in place from day one. |
 | **[Data Migration](https://buildlinelabs.com/migration)** | Move off legacy platforms without losing a record. |
